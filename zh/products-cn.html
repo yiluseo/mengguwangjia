@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产品中心 | 山东竣安金属结构</title>
+<meta name="description" content="螺栓球网架、焊接球网架、锥形网架——各种类型钢结构网架产品。">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+  body { font-family: 'Noto Sans SC', -apple-system, sans-serif; }
+  .page-banner { background: linear-gradient(135deg, #0c1e36, #2563eb); }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s; }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+  .product-card { transition: all 0.3s; }
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
+  .tab-btn.active { background: #2563eb; color: white; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087</span>
+    <span class="hidden sm:block">周一至周六 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index-cn.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">竣</div>
+        <div><div class="font-bold text-gray-900 leading-tight">山东竣安</div><div class="text-xs text-gray-500">金属结构</div></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index-cn.html" class="nav-link font-medium">首页</a>
+        <a href="about-cn.html" class="nav-link font-medium">关于我们</a>
+        <a href="products-cn.html" class="nav-link active font-medium">产品中心</a>
+        <a href="cases-cn.html" class="nav-link font-medium">工程案例</a>
+        <a href="honors-cn.html" class="nav-link font-medium">实力资质</a>
+        <a href="articles-cn.html" class="nav-link font-medium">技术百科</a>
+        <a href="contact-cn.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition">获取报价</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index-cn.html" class="block py-3 font-medium">首页</a>
+      <a href="about-cn.html" class="block py-3 font-medium">关于我们</a>
+      <a href="products-cn.html" class="block py-3 font-medium">产品中心</a>
+      <a href="cases-cn.html" class="block py-3 font-medium">工程案例</a>
+      <a href="honors-cn.html" class="block py-3 font-medium">实力资质</a>
+      <a href="articles-cn.html" class="block py-3 font-medium">技术百科</a>
+      <a href="contact-cn.html" class="block py-3 font-medium">联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-banner text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">产品中心</h1>
+    <p class="text-xl text-blue-100">全类型钢结构网架，满足您的项目需求</p>
+  </div>
+</section>
+
+<section class="py-6 bg-white sticky top-16 z-40 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <button class="tab-btn active px-5 py-2 rounded-full border-2 border-blue-600 font-medium text-sm transition" data-cat="all">全部</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="bolt">螺栓球网架</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="weld">焊接球网架</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="cone">锥形网架</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="custom">定制化</button>
+    </div>
+  </div>
+</section>
+
+<section class="py-12 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- 对比表 -->
+<section class="py-16 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">产品对比</h2>
+    <div class="w-20 h-1 bg-blue-600 mx-auto mb-10"></div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="p-4 text-left font-bold">项目</th>
+            <th class="p-4 text-center font-bold text-blue-700">螺栓球网架</th>
+            <th class="p-4 text-center font-bold text-purple-700">焊接球网架</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y">
+          <tr><td class="p-4 font-medium">连接方式</td><td class="p-4 text-center">螺栓连接</td><td class="p-4 text-center">焊接连接</td></tr>
+          <tr><td class="p-4 font-medium">最大跨度</td><td class="p-4 text-center">30米以内</td><td class="p-4 text-center">100米以上</td></tr>
+          <tr><td class="p-4 font-medium">质量控制</td><td class="p-4 text-center">工厂100%完成</td><td class="p-4 text-center">工厂 + 现场</td></tr>
+          <tr><td class="p-4 font-medium">安装难度</td><td class="p-4 text-center">简单快捷</td><td class="p-4 text-center">需要专业焊工</td></tr>
+          <tr><td class="p-4 font-medium">可拆装</td><td class="p-4 text-center">可以</td><td class="p-4 text-center">不行</td></tr>
+          <tr><td class="p-4 font-medium">价格</td><td class="p-4 text-center text-green-600 font-medium">更便宜</td><td class="p-4 text-center text-yellow-600 font-medium">中等</td></tr>
+          <tr><td class="p-4 font-medium">适合场景</td><td class="p-4 text-center">中小跨度项目</td><td class="p-4 text-center">大跨度项目</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 常见问题 -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">常见问题</h2>
+    <div class="w-20 h-1 bg-blue-600 mx-auto mb-10"></div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>选螺栓球还是焊接球？</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          30米以内的项目选螺栓球更划算，安装快、成本低、质量稳定。超过30米建议焊接球，承载力更强。我们工程师会根据您的图纸免费给出建议。
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>产品质保多久？</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          所有产品提供 <b>10年结构质保</b>。材料、加工、连接件全部在质保范围内。
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>可以发到蒙古吗？</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          <b>可以</b>。蒙古、俄罗斯、中亚都能发。铁路运输到乌兰巴托7-10天，清关文件我们全部负责。
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>能做定制形状吗？</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          <b>当然</b>。任意形状、尺寸、颜色都可以，给我们图纸就行。
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-gradient-to-r from-blue-700 to-blue-900 text-white text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-4">不知道选哪种？</h2>
+    <p class="text-blue-100 mb-8">发项目图纸，工程师免费给您选型报价</p>
+    <a href="contact-cn.html" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 transition inline-block">免费获取方案</a>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-12 text-center">
+    <p>© 2026 山东竣安金属结构有限公司 版权所有</p>
+    <p class="text-sm mt-2">📞 +86 189-0537-7087</p>
+  </div>
+</footer>
+
+<script>
+const products = [
+  { cat:'bolt', title:'螺栓球网架 — 正放四角锥', desc:'最常见类型，四面均匀对称。', img:'product-1.jpg', span:'≤30m', use:'屋面' },
+  { cat:'bolt', title:'螺栓球网架 — 三角锥', desc:'更强承载，三角网格。', img:'product-2.jpg', span:'≤40m', use:'体育馆' },
+  { cat:'bolt', title:'螺栓球网架 — 屋面型', desc:'坡度设计，雨雪排放好。', img:'product-3.jpg', span:'≤25m', use:'厂房' },
+  { cat:'weld', title:'焊接球网架 — 大跨度', desc:'100米以上可用。', img:'product-5.jpg', span:'≤100m+', use:'体育场' },
+  { cat:'weld', title:'焊接球网架 — 双层', desc:'双层结构，承载超强。', img:'product-6.jpg', span:'≤80m', use:'飞机库' },
+  { cat:'cone', title:'锥形网架 — 储罐顶盖', desc:'上开锥形，储罐粮仓用。', img:'product-4.jpg', span:'20-60m', use:'工厂' },
+  { cat:'cone', title:'锥形网架 — 圆形基座', desc:'圆形基础配套锥形。', img:'product-7.jpg', span:'≤30m', use:'水池' },
+  { cat:'custom', title:'定制网架 — 任意形状', desc:'按您的图纸做。', img:'product-8.jpg', span:'定制', use:'联系' },
+  { cat:'custom', title:'特殊防腐网架', desc:'耐腐蚀、耐高温。', img:'product-9.jpg', span:'定制', use:'联系' },
+];
+
+function renderProducts(cat) {
+  const grid = document.getElementById('productsGrid');
+  const list = cat === 'all' ? products : products.filter(p => p.cat === cat);
+  grid.innerHTML = list.map(p => `
+    <a href="product-detail-cn.html" class="product-card bg-white rounded-2xl overflow-hidden shadow">
+      <div class="h-52 overflow-hidden relative">
+        <img src="../images/${p.img}" class="w-full h-full object-cover" alt="${p.title}">
+        <div class="absolute top-3 right-3 bg-white/90 px-3 py-1 rounded-full text-blue-700 text-xs font-bold shadow">${p.span}</div>
+      </div>
+      <div class="p-6">
+        <h3 class="font-bold text-lg mb-2">${p.title}</h3>
+        <p class="text-gray-600 text-sm mb-3">${p.desc}</p>
+        <div class="flex items-center justify-between pt-3 border-t">
+          <span class="text-xs text-gray-500">🎯 ${p.use}</span>
+          <span class="text-blue-600 text-sm font-medium">查看 →</span>
+        </div>
+      </div>
+    </a>
+  `).join('');
+}
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.classList.add('text-blue-600'); });
+    btn.classList.add('active'); btn.classList.remove('text-blue-600');
+    renderProducts(btn.dataset.cat);
+  });
+});
+renderProducts('all');
+
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+</script>
+</body>
+</html>

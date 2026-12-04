@@ -1,0 +1,233 @@
+﻿<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бүтээгдэхүүн | Шандун Жуанььань</title>
+<meta name="description" content="Боолттой бөмбөг тор, гагнасан бөмбөг тор, конус тор — ган тороон байгууламжийн бүх төрөл.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mongolian:wght@300;400;500;700&display=swap');
+  body { font-family: 'Noto Sans Mongolian', sans-serif; }
+  .page-banner { background: linear-gradient(135deg, #0c1e36, #2563eb); }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s; }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+  .product-card { transition: all 0.3s; }
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
+  .tab-btn.active { background: #2563eb; color: white; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087 </span>
+    <span class="hidden sm:block">Даваа-Бямба 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">ЖА</div>
+        <div><div class="font-bold text-gray-900 leading-tight">Жуанььань</div><div class="text-xs text-gray-500">Металл Бүтэц</div></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="nav-link font-medium">Нүүр</a>
+        <a href="about.html" class="nav-link font-medium">Бидний тухай</a>
+        <a href="products.html" class="nav-link active font-medium">Бүтээгдэхүүн</a>
+        <a href="cases.html" class="nav-link font-medium">Төслүүд</a>
+        <a href="honors.html" class="nav-link font-medium">Хүч чадал</a>
+        <a href="articles.html" class="nav-link font-medium">Мэдлэг</a>
+        <a href="contact.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition">Үнийн санал</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index.html" class="block py-3 font-medium">Нүүр</a>
+      <a href="about.html" class="block py-3 font-medium">Бидний тухай</a>
+      <a href="products.html" class="block py-3 font-medium">Бүтээгдэхүүн</a>
+      <a href="cases.html" class="block py-3 font-medium">Төслүүд</a>
+      <a href="honors.html" class="block py-3 font-medium">Хүч чадал</a>
+      <a href="articles.html" class="block py-3 font-medium">Мэдлэг</a>
+      <a href="contact.html" class="block py-3 font-medium">Холбогдох</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-banner text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Бүтээгдэхүүний төв</h1>
+    <p class="text-xl text-blue-100">Бүх төрлийн ган тороон байгууламж — таны хэрэгцээнд тохирсон шийдэл</p>
+  </div>
+</section>
+
+<!-- Tabs -->
+<section class="py-6 bg-white sticky top-16 z-40 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex flex-wrap gap-2 justify-center">
+      <button class="tab-btn active px-5 py-2 rounded-full border-2 border-blue-600 font-medium text-sm transition" data-cat="all">БҮГД</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="bolt">БООЛТТОЙ ТОР</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="weld">ГАГНАСАН ТОР</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="cone">КОНУС ТОР</button>
+      <button class="tab-btn px-5 py-2 rounded-full border-2 border-blue-600 text-blue-600 font-medium text-sm transition hover:bg-blue-50" data-cat="custom">ЗАХИАЛГАТ</button>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="py-12 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div id="productsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- Comparison Table -->
+<section class="py-16 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">Бүтээгдэхүүний харьцуулалт</h2>
+    <div class="w-20 h-1 bg-blue-600 mx-auto mb-10"></div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="p-4 text-left font-bold">Үзүүлэлт</th>
+            <th class="p-4 text-center font-bold text-blue-700">Боолттой бөмбөг тор</th>
+            <th class="p-4 text-center font-bold text-purple-700">Гагнасан бөмбөг тор</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y">
+          <tr><td class="p-4 font-medium">Холбох арга</td><td class="p-4 text-center">Боолтоор</td><td class="p-4 text-center">Гагнуураар</td></tr>
+          <tr><td class="p-4 font-medium">Дээд зай</td><td class="p-4 text-center">30м хүртэл</td><td class="p-4 text-center">100м+</td></tr>
+          <tr><td class="p-4 font-medium">Чанарын хяналт</td><td class="p-4 text-center">Үйлдвэрт 100%</td><td class="p-4 text-center">Үйлдвэр + талбайд</td></tr>
+          <tr><td class="p-4 font-medium">Суурилуулалт</td><td class="p-4 text-center">Хялбар, хурдан</td><td class="p-4 text-center">Гагнуурын мэргэжилтэн хэрэгтэй</td></tr>
+          <tr><td class="p-4 font-medium">Задлах</td><td class="p-4 text-center">Боломжтой</td><td class="p-4 text-center">Боломжгүй</td></tr>
+          <tr><td class="p-4 font-medium">Өртөг</td><td class="p-4 text-center text-green-600 font-medium">Илүү хямд</td><td class="p-4 text-center text-yellow-600 font-medium">Дунд зэрэг</td></tr>
+          <tr><td class="p-4 font-medium">Хамгийн тохиромжтой</td><td class="p-4 text-center">Дунд зэргийн зайтай төслүүд</td><td class="p-4 text-center">Том зайтай төслүүд</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">Бүтээгдэхүүний тухай асуултууд</h2>
+    <div class="w-20 h-1 bg-blue-600 mx-auto mb-10"></div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>Аль торыг сонгох вэ? Боолттой уу, гагнасан уу?</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          Хэрэв таны төсөл <b>30 метрээс бага зайтай</b> бол боолттой торыг сонгохыг зөвлөж байна. Хямд, угсрахад хялбар, чанарын баталгаатай. Хэрэв <b>30 метрээс том зай</b> хэрэгтэй бол гагнасан тор илүү тохиромжтой. Манай инженерүүд таны төслийн зурагт үндэслэн үнэгүй зөвлөгөө өгнө.
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>Бүтээгдэхүүний баталгаа хэр удаан вэ?</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          Бүх бүтээгдэхүүнд <b>10 жилийн баталгаа</b> өгдөг. Материалын чанар, үйлдвэрлэлийн алдаа, холбох эд анги зэрэг баталгаанд орно. Засвар үйлчилгээг төлбөртэйгээр үргэлжлүүлэн авах боломжтой.
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>Монголд хүргэж өгдөг үү?</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          <b>Тийм</b>. Монгол руу тогтмол экспорт хийдэг. Төмөр замаар Улаанбаатар руу 7-10 хоногт хүргэж өгдөг. Гаалийн бичиг баримт, тээвэрлэлтийн зохицуулалтыг бид хариуцна.
+        </div>
+      </details>
+      <details class="bg-white rounded-xl shadow overflow-hidden">
+        <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+          <span>Захиалгат хэлбэр хийдэг үү?</span>
+          <span class="text-blue-600 text-xl">+</span>
+        </summary>
+        <div class="px-5 pb-5 text-gray-600 text-sm">
+          <b>Мэдээж</b>. Таны зураг төслийн дагуу ямар ч хэлбэр, хэмжээ, өнгөтэй тор хийнэ. Тусгай зориулалтын (зэврэлтэд тэсвэртэй, өндөр температурт) бол тусгай материал хэрэглэнэ.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-gradient-to-r from-blue-700 to-blue-900 text-white text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-4">Ямар бүтээгдэхүүн хэрэгтэйгээ мэдэхгүй байна уу?</h2>
+    <p class="text-blue-100 mb-8">Төслийнхөө зураг эсвэл мэдээллийг илгээж, манай инженерүүд үнэгүй зөвлөгөө өгнө</p>
+    <a href="contact.html" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 transition inline-block">Үнэгүй зөвлөгөө авах</a>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-12 text-center">
+    <p>© 2026 Шандун Жуанььань Металл Бүтэцийн ХХК. Бүх эрх хамгаалагдсан.</p>
+    <p class="text-sm mt-2">📞 +86 189-0537-7087 </p>
+  </div>
+</footer>
+
+<script>
+const products = [
+  { cat:'bolt', title:'Боолттой бөмбөг тор — Дөрвөлжин форма', desc:'Хамгийн түгээмэл төрөл, дөрвөн талдаа тэгш.', img:'product-1.jpg', span:'30м', use:'Дээд талын дээвэр' },
+  { cat:'bolt', title:'Боолттой бөмбөг тор — Гурвалжин форма', desc:'Илүү бат бөх, гурвалжин тэгш хэмтэй.', img:'product-2.jpg', span:'40м', use:'Спорт заал' },
+  { cat:'bolt', title:'Боолттой бөмбөг тор — Тахир дээвэр', desc:'Налуу хэлбэртэй, бороо цас сайн урсдаг.', img:'product-3.jpg', span:'25м', use:'Үйлдвэрийн барилга' },
+  { cat:'weld', title:'Гагнасан бөмбөг тор — Том зай', desc:'100 метр хүртэлх зайд тохиромжтой.', img:'product-5.jpg', span:'100м+', use:'Стадион' },
+  { cat:'weld', title:'Гагнасан бөмбөг тор — Хос давхарга', desc:'Давхар бүтэц, ачаалал даах чадвар өндөр.', img:'product-6.jpg', span:'80м', use:'Авиа ангар' },
+  { cat:'cone', title:'Конус хэлбэртэй тор — Цистерн', desc:'Дээшээ конус, цистерн, силосын дээвэр.', img:'product-4.jpg', span:'20-60м', use:'Үйлдвэрийн цех' },
+  { cat:'cone', title:'Конус хэлбэртэй тор — Бөөрөнхий', desc:'Бөөрөнхий суурьт тохирсон конус.', img:'product-7.jpg', span:'30м', use:'Усны сан' },
+  { cat:'custom', title:'Захиалгат тор — Ямар ч хэлбэр', desc:'Таны зураг, санаачилгаар бүх төрлийн захиалга.', img:'product-8.jpg', span:'Захиалга', use:'Холбогдох' },
+  { cat:'custom', title:'Тусгай зориулалтын тор', desc:'Зэврэлтэд тэсвэртэй, өндөр температурт.', img:'product-9.jpg', span:'Захиалга', use:'Холбогдох' },
+];
+
+function renderProducts(cat) {
+  const grid = document.getElementById('productsGrid');
+  const list = cat === 'all' ? products : products.filter(p => p.cat === cat);
+  grid.innerHTML = list.map(p => `
+    <a href="product-detail.html" class="product-card bg-white rounded-2xl overflow-hidden shadow">
+      <div class="h-52 overflow-hidden relative">
+        <img src="images/${p.img}" class="w-full h-full object-cover" alt="${p.title}">
+        <div class="absolute top-3 right-3 bg-white/90 px-3 py-1 rounded-full text-blue-700 text-xs font-bold shadow">${p.span}</div>
+      </div>
+      <div class="p-6">
+        <h3 class="font-bold text-lg mb-2">${p.title}</h3>
+        <p class="text-gray-600 text-sm mb-3">${p.desc}</p>
+        <div class="flex items-center justify-between pt-3 border-t">
+          <span class="text-xs text-gray-500">🎯 ${p.use}</span>
+          <span class="text-blue-600 text-sm font-medium">Захиалах →</span>
+        </div>
+      </div>
+    </a>
+  `).join('');
+}
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.classList.add('text-blue-600'); });
+    btn.classList.add('active'); btn.classList.remove('text-blue-600');
+    renderProducts(btn.dataset.cat);
+  });
+});
+
+renderProducts('all');
+
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+});
+</script>
+</body>
+</html>

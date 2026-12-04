@@ -1,0 +1,317 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>联系我们 | 山东竣安金属结构</title>
+<meta name="description" content="联系山东竣安，获取钢结构网架报价和方案。">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+  body { font-family: 'Noto Sans SC', -apple-system, sans-serif; }
+  .page-banner { background: linear-gradient(135deg, #0c1e36, #2563eb); }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s; }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+  .contact-card { transition: all 0.3s; }
+  .contact-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0,0,0,0.1); }
+  input, textarea, select { outline: none; }
+  input:focus, textarea:focus, select:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087</span>
+    <span class="hidden sm:block">周一至周六 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index-cn.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">竣</div>
+        <div><div class="font-bold text-gray-900 leading-tight">山东竣安</div><div class="text-xs text-gray-500">金属结构</div></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index-cn.html" class="nav-link font-medium">首页</a>
+        <a href="about-cn.html" class="nav-link font-medium">关于我们</a>
+        <a href="products-cn.html" class="nav-link font-medium">产品中心</a>
+        <a href="cases-cn.html" class="nav-link font-medium">工程案例</a>
+        <a href="honors-cn.html" class="nav-link font-medium">实力资质</a>
+        <a href="articles-cn.html" class="nav-link font-medium">技术百科</a>
+        <a href="contact-cn.html" class="nav-link active font-medium">联系我们</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index-cn.html" class="block py-3 font-medium">首页</a>
+      <a href="about-cn.html" class="block py-3 font-medium">关于我们</a>
+      <a href="products-cn.html" class="block py-3 font-medium">产品中心</a>
+      <a href="cases-cn.html" class="block py-3 font-medium">工程案例</a>
+      <a href="honors-cn.html" class="block py-3 font-medium">实力资质</a>
+      <a href="articles-cn.html" class="block py-3 font-medium">技术百科</a>
+      <a href="contact-cn.html" class="block py-3 font-medium">联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-banner text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">联系我们</h1>
+    <p class="text-xl text-blue-100">有任何项目需求或疑问，随时联系我们</p>
+  </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 mb-16">
+      <div class="contact-card bg-white rounded-2xl p-8 text-center shadow">
+        <a href="tel:+8618905377087" class="block">
+          <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">📞</div>
+          <h4 class="font-bold mb-2">电话</h4>
+          <p class="text-blue-600 font-medium">+86 189-0537-7087</p>
+          <p class="text-xs text-gray-500 mt-2">周一至周六 08:00-20:00</p>
+        </a>
+      </div>
+      <div class="contact-card bg-white rounded-2xl p-8 text-center shadow">
+        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">💬</div>
+        <h4 class="font-bold mb-2">微信</h4>
+        <p class="text-yellow-600 font-medium">+86 18905377087</p>
+        <p class="text-xs text-gray-500 mt-2">7天 24小时</p>
+      </div>
+      <div class="contact-card bg-white rounded-2xl p-8 text-center shadow">
+        <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">📍</div>
+        <h4 class="font-bold mb-2">地址</h4>
+        <p class="text-gray-700 text-sm font-medium">山东省济宁市高新区黄屯街道</p>
+        <p class="text-xs text-gray-500 mt-2">第十一工业园B区</p>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+      <div class="bg-white rounded-2xl shadow-lg p-8">
+        <h3 class="text-2xl font-bold mb-2">在线留言 / 获取报价</h3>
+        <div class="w-16 h-1 bg-blue-600 mb-6"></div>
+        <!-- ⚠️ 上线前：把下面 web3forms.com 申请的 access key 替换到 value 里 -->
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+          <input type="hidden" name="subject" value="网站报价咨询 — 山东竣安">
+          <input type="hidden" name="from_name" value="网站访客">
+          <input type="hidden" name="botcheck" class="hidden" style="display: none !important">
+
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-2">您的姓名 *</label>
+            <input type="text" name="name" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg" placeholder="请输入姓名">
+          </div>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm font-medium mb-2">联系电话 *</label>
+              <input type="tel" name="phone" required class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg" placeholder="请输入手机号">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">其他联系方式</label>
+              <input type="text" name="extra_contact" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg" placeholder="微信、QQ等">
+            </div>
+          </div>
+          <div class="mb-4">
+            <label class="block text-sm font-medium mb-2">需要的产品类型</label>
+            <select name="product_type" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg bg-white">
+              <option value="">请选择</option>
+              <option>螺栓球网架</option>
+              <option>焊接球网架</option>
+              <option>锥形网架</option>
+              <option>定制化网架</option>
+              <option>不太清楚 / 需要建议</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-sm font-medium mb-2">跨度（米）</label>
+              <input type="number" name="span" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg" placeholder="例如：20">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">面积（㎡）</label>
+              <input type="number" name="area" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg" placeholder="例如：500">
+            </div>
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm font-medium mb-2">项目详情描述</label>
+            <textarea name="message" rows="4" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg resize-none" placeholder="项目地点、预算、期望完工时间、特殊要求等..."></textarea>
+          </div>
+          <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-700 transition">提交 · 获取报价</button>
+          <p id="formMsg" class="hidden mt-4 p-4 rounded-lg text-center"></p>
+        </form>
+        <p class="hidden wf-email" style="position:absolute;left:-9999px;">form@junanjs.com</p>
+      </div>
+
+      <div>
+        <h3 class="text-2xl font-bold mb-2">常见问题</h3>
+        <div class="w-16 h-1 bg-blue-600 mb-6"></div>
+        <div class="space-y-4">
+          <details class="bg-white rounded-xl shadow overflow-hidden">
+            <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+              <span>报价多久能给？</span>
+              <span class="text-blue-600 text-xl">+</span>
+            </summary>
+            <div class="px-5 pb-5 text-gray-600 text-sm">
+              收到项目信息后 <b>24小时内</b> 给出初步报价。需要详细设计和精确计算的话，3-7天出完整方案。
+            </div>
+          </details>
+          <details class="bg-white rounded-xl shadow overflow-hidden">
+            <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+              <span>蒙古能发货吗？</span>
+              <span class="text-blue-600 text-xl">+</span>
+            </summary>
+            <div class="px-5 pb-5 text-gray-600 text-sm">
+              <b>可以</b>。蒙古、俄罗斯、中亚都能发，铁路运输7-10天到乌兰巴托，清关文件全部负责。
+            </div>
+          </details>
+          <details class="bg-white rounded-xl shadow overflow-hidden">
+            <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+              <span>安装谁来做？</span>
+              <span class="text-blue-600 text-xl">+</span>
+            </summary>
+            <div class="px-5 pb-5 text-gray-600 text-sm">
+              我们有 <b>专业安装队</b>。如果您自己有安装队，我们提供完整图纸和技术指导，也可以远程指导。
+            </div>
+          </details>
+          <details class="bg-white rounded-xl shadow overflow-hidden">
+            <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+              <span>质保多久？</span>
+              <span class="text-blue-600 text-xl">+</span>
+            </summary>
+            <div class="px-5 pb-5 text-gray-600 text-sm">
+              <b>10年结构质保</b>，材料全部有质检报告，ISO 9001认证生产。
+            </div>
+          </details>
+          <details class="bg-white rounded-xl shadow overflow-hidden">
+            <summary class="cursor-pointer p-5 font-bold flex justify-between items-center hover:bg-gray-50">
+              <span>能做定制形状吗？</span>
+              <span class="text-blue-600 text-xl">+</span>
+            </summary>
+            <div class="px-5 pb-5 text-gray-600 text-sm">
+              <b>完全可以</b>。任意形状、尺寸、颜色，给我们图纸就能做。
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 地址 -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8">
+        <h3 class="text-2xl font-bold mb-4">公司位置</h3>
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <span class="text-2xl">🏢</span>
+            <div>
+              <h4 class="font-bold">工厂 & 办公室</h4>
+              <p class="text-gray-600 text-sm">山东省济宁市高新区黄屯街道第十一工业园B区</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="text-2xl">🚄</span>
+            <div>
+              <h4 class="font-bold">最近火车站</h4>
+              <p class="text-gray-600 text-sm">济宁火车站 — 20公里</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="text-2xl">✈️</span>
+            <div>
+              <h4 class="font-bold">机场</h4>
+              <p class="text-gray-600 text-sm">济宁嘉祥机场 — 30公里</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="text-2xl">🚢</span>
+            <div>
+              <h4 class="font-bold">港口</h4>
+              <p class="text-gray-600 text-sm">青岛港 — 350公里（发蒙古主要港口）</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-gradient-to-br from-slate-50 to-slate-100 rounded-2xl p-8">
+        <h3 class="text-2xl font-bold mb-4">出口蒙古</h3>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          山东竣安常年对蒙古出口钢结构网架。从济宁经青岛港铁路运输到乌兰巴托，全程7-10天。
+        </p>
+        <div class="bg-white rounded-xl p-6 shadow-sm">
+          <h4 class="font-bold text-blue-700 mb-3">出口服务优势：</h4>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li>✅ 全部清关文件我们负责</li>
+            <li>✅ 关税、税率我们帮您咨询</li>
+            <li>✅ 详细安装指导说明书</li>
+            <li>✅ 远程技术支持</li>
+            <li>✅ 可赴蒙安装服务</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-12 text-center">
+    <p>© 2026 山东竣安金属结构有限公司 版权所有</p>
+    <p class="text-sm mt-2">📞 +86 189-0537-7087</p>
+  </div>
+</footer>
+
+<script>
+// Web3Forms 表单提交处理
+const form = document.getElementById('contactForm');
+const msg = document.getElementById('formMsg');
+
+form.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  msg.classList.remove('hidden', 'bg-green-50', 'text-green-700', 'bg-red-50', 'text-red-700');
+  msg.textContent = '提交中...';
+  msg.classList.add('bg-blue-50', 'text-blue-700');
+  msg.classList.remove('hidden');
+
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: new FormData(form)
+    });
+    const result = await response.json();
+
+    if (result.success) {
+      msg.classList.remove('bg-blue-50', 'text-blue-700', 'bg-red-50', 'text-red-700');
+      msg.classList.add('bg-green-50', 'text-green-700');
+      msg.textContent = '✅ 提交成功！我们的工程师将在24小时内与您联系。';
+      form.reset();
+    } else {
+      msg.classList.remove('bg-blue-50', 'text-blue-700', 'bg-green-50', 'text-green-700');
+      msg.classList.add('bg-red-50', 'text-red-700');
+      msg.textContent = '❌ 提交失败：' + (result.message || '请稍后再试');
+    }
+  } catch (err) {
+    msg.classList.remove('bg-blue-50', 'text-blue-700', 'bg-green-50', 'text-green-700');
+    msg.classList.add('bg-red-50', 'text-red-700');
+    msg.textContent = '❌ 网络错误，请直接拨打电话：+86 189-0537-7087';
+  }
+  setTimeout(() => msg.classList.add('hidden'), 8000);
+});
+
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+});
+</script>
+</body>
+</html>

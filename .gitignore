@@ -1,0 +1,25 @@
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.log
+*.tmp
+.bak
+
+# Trae HTML 打包产物
+.trae-html-share-packages/
+
+# Node (如果以后用)
+node_modules/
+npm-debug.log*
+
+# Decap CMS 本地测试 (不上传 admin.html 旧版跳转页没关系)
+# 注意: 不要把 articles.json 加进 gitignore！它是网站核心数据

@@ -1,0 +1,204 @@
+﻿<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мэдлэг, мэдээ | Шандун Жуанььань</title>
+<meta name="description" content="Ган тороон байгууламжийн талаар техникийн мэдлэг, зөвлөгөө, харьцуулалт.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mongolian:wght@300;400;500;700&display=swap');
+  body { font-family: 'Noto Sans Mongolian', sans-serif; }
+  .page-banner { background: linear-gradient(135deg, #0c1e36, #2563eb); }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s; }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087 </span>
+    <span class="hidden sm:block">Даваа-Бямба 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">ЖА</div>
+        <div><div class="font-bold text-gray-900 leading-tight">Жуанььань</div><div class="text-xs text-gray-500">Металл Бүтэц</div></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="nav-link font-medium">Нүүр</a>
+        <a href="about.html" class="nav-link font-medium">Бидний тухай</a>
+        <a href="products.html" class="nav-link font-medium">Бүтээгдэхүүн</a>
+        <a href="cases.html" class="nav-link font-medium">Төслүүд</a>
+        <a href="honors.html" class="nav-link font-medium">Хүч чадал</a>
+        <a href="articles.html" class="nav-link active font-medium">Мэдлэг</a>
+        <a href="contact.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition">Үнийн санал</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index.html" class="block py-3 font-medium">Нүүр</a>
+      <a href="about.html" class="block py-3 font-medium">Бидний тухай</a>
+      <a href="products.html" class="block py-3 font-medium">Бүтээгдэхүүн</a>
+      <a href="cases.html" class="block py-3 font-medium">Төслүүд</a>
+      <a href="honors.html" class="block py-3 font-medium">Хүч чадал</a>
+      <a href="articles.html" class="block py-3 font-medium">Мэдлэг</a>
+      <a href="contact.html" class="block py-3 font-medium">Холбогдох</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-banner text-white py-20">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Мэдлэгийн төв</h1>
+    <p class="text-xl text-blue-100">Ган тороон байгууламжийн талаар асуултынхаа хариултыг эндээс олно</p>
+  </div>
+</section>
+
+<!-- Article List -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid lg:grid-cols-3 gap-6">
+      <!-- Article Cards (JS renders from articles.json) -->
+      <div class="lg:col-span-2 space-y-6" id="articleCards">
+        <div class="text-center py-12 text-gray-400">loading...</div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="space-y-6">
+        <!-- Categories -->
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h4 class="font-bold mb-4">Ангилал</h4>
+          <ul class="space-y-2 text-sm" id="catList"></ul>
+        </div>
+
+        <!-- Popular -->
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h4 class="font-bold mb-4">Хамгийн сүүлийн нийтлэлүүд</h4>
+          <ul class="space-y-3 text-sm" id="popularList"></ul>
+        </div>
+
+        <!-- Subscribe CTA -->
+        <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-6 text-white">
+          <h4 class="font-bold text-lg mb-2">Үнэгүй зөвлөгөө</h4>
+          <p class="text-sm text-blue-100 mb-4">Төслийнхөө зураг, мэдээллийг илгээж, 24 цагийн дотор үнийн санал аваарай.</p>
+          <a href="contact.html" class="block text-center bg-yellow-400 text-gray-900 px-4 py-2 rounded-lg font-bold hover:bg-yellow-300 transition">Захиалах</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-12 text-center">
+    <p>© 2026 Шандун Жуанььань Металл Бүтэцийн ХХК. Бүх эрх хамгаалагдсан.</p>
+    <p class="text-sm mt-2">📞 +86 189-0537-7087 </p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+});
+
+// ====== 从 articles.json 加载文章 ======
+let currentCat = '';
+let allData = null;
+
+fetch('articles.json')
+  .then(r => r.json())
+  .then(data => {
+    allData = data;
+    renderAll();
+  })
+  .catch(err => {
+    document.getElementById('articleCards').innerHTML = '<div class="text-center py-12 text-red-400">文章数据加载失败</div>';
+  });
+
+function renderAll() {
+  renderCatList();
+  renderPopular();
+  renderArticles();
+}
+
+function renderCatList() {
+  const list = allData.categories.map(c => {
+    const count = allData.articles.filter(a => a.category === c.id).length;
+    const active = currentCat === c.id ? ' text-blue-600 font-bold' : '';
+    return `<li><a href="?cat=${c.id}" data-cat="${c.id}" class="flex justify-between hover:text-blue-600${active}"><span>${c.name}</span><span class="text-gray-400">${count}</span></a></li>`;
+  }).join('');
+  document.getElementById('catList').innerHTML = list;
+  // 点击筛选
+  document.querySelectorAll('#catList a').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      currentCat = a.dataset.cat === currentCat ? '' : a.dataset.cat;
+      renderAll();
+    });
+  });
+}
+
+function renderPopular() {
+  const latest = allData.articles.slice().sort((a,b) => b.date.localeCompare(a.date)).slice(0, 4);
+  document.getElementById('popularList').innerHTML = latest.map(a =>
+    `<li><a href="article-detail.html?id=${a.id}" class="hover:text-blue-600 block truncate">${a.title}</a></li>`
+  ).join('');
+}
+
+function renderArticles() {
+  let list = allData.articles.slice();
+  if (currentCat) list = list.filter(a => a.category === currentCat);
+  list.sort((a,b) => b.date.localeCompare(a.date));
+
+  if (list.length === 0) {
+    document.getElementById('articleCards').innerHTML = '<div class="text-center py-12 text-gray-400">暂无文章</div>';
+    return;
+  }
+
+  document.getElementById('articleCards').innerHTML = list.map(a => {
+    const cat = allData.categories.find(c => c.id === a.category);
+    const catName = cat ? cat.name : a.category;
+    const catClass = cat ? cat.id : 'tech';
+    // 根据分类决定颜色
+    const colors = {
+      tech: 'bg-blue-100 text-blue-700',
+      design: 'bg-yellow-100 text-yellow-700',
+      compare: 'bg-purple-100 text-purple-700',
+      custom: 'bg-green-100 text-green-700',
+      maintain: 'bg-red-100 text-red-700',
+      news: 'bg-teal-100 text-teal-700'
+    };
+    return `<a href="article-detail.html?id=${a.id}" class="block bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl transition">
+      ${a.cover ? `<div class="h-40 overflow-hidden"><img src="${a.cover}" class="w-full h-full object-cover" alt=""></div>` : ''}
+      <div class="p-6">
+        <div class="flex items-center gap-2 text-xs mb-2">
+          <span class="${colors[catClass] || 'bg-gray-100 text-gray-700'} px-2 py-1 rounded font-medium">${catName}</span>
+          <span class="text-gray-500">${a.date}</span>
+        </div>
+        <h3 class="font-bold text-xl mb-2 leading-snug">${a.title}</h3>
+        <p class="text-gray-600 text-sm">${a.excerpt || ''}</p>
+        <div class="text-xs text-gray-400 mt-3">${a.readTime || ''}</div>
+      </div>
+    </a>`;
+  }).join('');
+}
+
+// 支持 URL ?cat= 筛选
+const urlCat = new URLSearchParams(location.search).get('cat');
+if (urlCat) currentCat = urlCat;
+</script>
+</body>
+</html>

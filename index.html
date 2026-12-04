@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шандун Жуанььань Металл Бүтэцийн ХХК | Ган тороон байгууламж</title>
+<meta name="description" content="Ган тороон байгууламж, боолттой бөмбөг тор, гагнасан бөмбөг тор — дизайн, үйлдвэрлэл, суурилуулалт, засвар үйлчилгээ нэг дор.">
+<meta name="keywords" content="ган тороон байгууламж, ган бүтэц, боолттой бөмбөг тор, гагнасан бөмбөг тор, Шандун">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mongolian:wght@300;400;500;700&display=swap');
+  body { font-family: 'Noto Sans Mongolian', sans-serif; }
+  .hero-gradient { background: linear-gradient(135deg, #0c1e36 0%, #1a3a5c 50%, #2563eb 100%); }
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+  .nav-link { position: relative; }
+  .nav-link::after {
+    content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+    background: #fbbf24; transition: width 0.3s;
+  }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  html { scroll-behavior: smooth; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087 </span>
+    <span class="hidden sm:block">Даваа-Бямба 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">ЖА</div>
+        <div>
+          <div class="font-bold text-gray-900 leading-tight">Жуанььань</div>
+          <div class="text-xs text-gray-500">Металл Бүтэц</div>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link active font-medium">Нүүр</a>
+        <a href="about.html" class="nav-link font-medium">Бидний тухай</a>
+        <a href="products.html" class="nav-link font-medium">Бүтээгдэхүүн</a>
+        <a href="cases.html" class="nav-link font-medium">Төслүүд</a>
+        <a href="honors.html" class="nav-link font-medium">Хүч чадал</a>
+        <a href="articles.html" class="nav-link font-medium">Мэдлэг</a>
+        <a href="contact.html" class="nav-link font-medium">Холбогдох</a>
+        <a href="contact.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition">Үнийн санал</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index.html" class="block py-3 font-medium">Нүүр</a>
+      <a href="about.html" class="block py-3 font-medium">Бидний тухай</a>
+      <a href="products.html" class="block py-3 font-medium">Бүтээгдэхүүн</a>
+      <a href="cases.html" class="block py-3 font-medium">Төслүүд</a>
+      <a href="honors.html" class="block py-3 font-medium">Хүч чадал</a>
+      <a href="articles.html" class="block py-3 font-medium">Мэдлэг</a>
+      <a href="contact.html" class="block py-3 font-medium">Холбогдох</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-gradient grid-pattern relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 py-24 md:py-36">
+    <div class="max-w-3xl">
+      <span class="inline-block bg-yellow-500/20 text-yellow-400 px-4 py-1 rounded-full text-sm font-medium mb-6">🏗️ Ган тороон байгууламжийн мэргэжилтэн</span>
+      <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-6">
+        Том зайтай <br>
+        <span class="text-yellow-400">ган тороон</span> байгууламж <br>
+        найдвартай, баталгаатай
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed">
+        Шандун Жуанььань — ган тороон байгууламжийн дизайн, үйлдвэрлэл, суурилуулалт, засвар үйлчилгээг нэг дор гүйцэтгэдэг мэргэжлийн компани. 15+ жилийн туршлага, 500+ амжилттай төсөл.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 transition shadow-lg">Үнийн санал авах →</a>
+        <a href="products.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-gray-900 transition">Бүтээгдэхүүн үзэх</a>
+      </div>
+    </div>
+  </div>
+  <div class="bg-black/30 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+      <div><div class="text-3xl font-bold text-yellow-400">15+</div><div class="text-sm text-gray-300">Жилийн туршлага</div></div>
+      <div><div class="text-3xl font-bold text-yellow-400">500+</div><div class="text-sm text-gray-300">Амжилттай төсөл</div></div>
+      <div><div class="text-3xl font-bold text-yellow-400">10000㎡</div><div class="text-sm text-gray-300">Үйлдвэрийн талбай</div></div>
+      <div><div class="text-3xl font-bold text-yellow-400">24/7</div><div class="text-sm text-gray-300">Үйлчилгээ</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Яагаад биднийг сонгох вэ?</h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-4 gap-6">
+      <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+        <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center text-3xl mx-auto mb-4">🎯</div>
+        <h3 class="font-bold text-lg mb-2">Мэргэжлийн дизайн</h3>
+        <p class="text-gray-600 text-sm">Бүх төсөлд тохирсон оновчтой шийдэл, дэвшилтэт программ хангамжтай</p>
+      </div>
+      <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+        <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center text-3xl mx-auto mb-4">🏭</div>
+        <h3 class="font-bold text-lg mb-2">Өөрийн үйлдвэр</h3>
+        <p class="text-gray-600 text-sm">10,000 квадрат метр талбайтай үйлдвэр, чанарын хяналт бүрэн</p>
+      </div>
+      <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+        <div class="w-16 h-16 bg-yellow-100 rounded-xl flex items-center justify-center text-3xl mx-auto mb-4">⚙️</div>
+        <h3 class="font-bold text-lg mb-2">Чанарын баталгаа</h3>
+        <p class="text-gray-600 text-sm">ISO 9001 сертификат, материал бүр чанарын гэрчилгээтэй</p>
+      </div>
+      <div class="card-hover bg-gray-50 rounded-2xl p-8 text-center">
+        <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center text-3xl mx-auto mb-4">🚀</div>
+        <h3 class="font-bold text-lg mb-2">Түргэн гүйцэтгэл</h3>
+        <p class="text-gray-600 text-sm">Хүссэн хугацаанд нь чанарын өндөр түвшинд нийлүүлж, суурилуулна</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Products -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Бүтээгдэхүүнүүдийн танилцуулга</h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+      <p class="text-gray-600">Төрөл бүрийн ган тороон байгууламж, захиалгат төсөлд тохирсон шийдэл</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <a href="product-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg">
+        <div class="h-48 overflow-hidden"><img src="images/product-1.jpg" class="w-full h-full object-cover"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Боолттой бөмбөг тор</h3>
+          <p class="text-gray-600 text-sm mb-4">Боолтоор холбогдсон, гагнуур хэрэглэдэггүй. Чанар өндөр, угсрахад хялбар, задлахад хялбар.</p>
+          <span class="text-blue-600 font-medium text-sm">Дэлгэрэнгүй →</span>
+        </div>
+      </a>
+      <a href="product-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg">
+        <div class="h-48 overflow-hidden"><img src="images/product-5.jpg" class="w-full h-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Гагнасан бөмбөг тор</h3>
+          <p class="text-gray-600 text-sm mb-4">Гагнуураар холбогдсон, том зайд тохиромжтой. Бат бөх, удаан эдэлгээтэй, ачаалал даах чадвар өндөр.</p>
+          <span class="text-blue-600 font-medium text-sm">Дэлгэрэнгүй →</span>
+        </div>
+      </a>
+      <a href="product-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg">
+        <div class="h-48 overflow-hidden"><img src="images/product-4.jpg" class="w-full h-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Конус хэлбэртэй тор</h3>
+          <p class="text-gray-600 text-sm mb-4">Дээшээ нээгдсэн конус, ихэвчлэн цистерн, силос, бөөний агуулахын дээвэрт ашиглагддаг.</p>
+          <span class="text-blue-600 font-medium text-sm">Дэлгэрэнгүй →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Application Areas -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Хаана ашигладаг вэ?</h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">🏟️</div>
+        <h4 class="font-bold">Спортын танхим</h4>
+        <p class="text-sm text-gray-600 mt-1">Стадион, заалын дээвэр</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">🏬</div>
+        <h4 class="font-bold">Худалдааны төв</h4>
+        <p class="text-sm text-gray-600 mt-1">Дотор талбайн гэрэлтүүлэгт дээвэр</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">⛽</div>
+        <h4 class="font-bold">Шатахуун түгээх станц</h4>
+        <p class="text-sm text-gray-600 mt-1">Хаалтын дээвэр</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">🏭</div>
+        <h4 class="font-bold">Үйлдвэрийн талбай</h4>
+        <p class="text-sm text-gray-600 mt-1">Машин тоног төхөөрөмжийн бүрхэвч</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">✈️</div>
+        <h4 class="font-bold">Нисэх буудал</h4>
+        <p class="text-sm text-gray-600 mt-1">Терминал, хангамжийн барилга</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">🚄</div>
+        <h4 class="font-bold">Төмөр замын буудал</h4>
+        <p class="text-sm text-gray-600 mt-1">Зорчигч талбайн дээвэр</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">📦</div>
+        <h4 class="font-bold">Агуулах</h4>
+        <p class="text-sm text-gray-600 mt-1">Логистикийн төвийн дээвэр</p>
+      </div>
+      <div class="text-center p-6 rounded-xl hover:bg-blue-50 transition">
+        <div class="text-5xl mb-3">🎨</div>
+        <h4 class="font-bold">Захиалгат төсөл</h4>
+        <p class="text-sm text-gray-600 mt-1">Ямар ч хэлбэр, хэмжээ</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Cases -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Сүүлийн үеийн төслүүд</h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+      <a href="cases.html" class="text-blue-600 hover:underline">Бүгдийг үзэх →</a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="case-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow">
+        <div class="h-44 overflow-hidden"><img src="images/case-1.jpg" class="w-full h-full object-cover"></div>
+        <div class="p-5">
+          <h3 class="font-bold text-base mb-1">Пуян Цяньфэн худалдааны төв</h3>
+          <p class="text-xs text-gray-500">20м зай · 2025 он</p>
+        </div>
+      </a>
+      <a href="case-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow">
+        <div class="h-44 overflow-hidden"><img src="images/case-2.jpg" class="w-full h-full object-cover"></div>
+        <div class="p-5">
+          <h3 class="font-bold text-base mb-1">Ухэ сий намын сургуулийн танхим</h3>
+          <p class="text-xs text-gray-500">20м зай · 2026 он</p>
+        </div>
+      </a>
+      <a href="case-detail.html" class="card-hover bg-white rounded-2xl overflow-hidden shadow">
+        <div class="h-44 overflow-hidden"><img src="images/case-3.jpg" class="w-full h-full object-cover"></div>
+        <div class="p-5">
+          <h3 class="font-bold text-base mb-1">Дунмин гүүрийн төлбөрийн цэг</h3>
+          <p class="text-xs text-gray-500">21м зай · 2026 он</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Articles -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Мэдлэг, мэдээ</h2>
+      <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+      <a href="articles.html" class="text-blue-600 hover:underline">Бүгдийг үзэх →</a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="article-detail.html" class="card-hover bg-gray-50 rounded-2xl p-6">
+        <div class="text-xs text-blue-600 font-medium mb-2">Техник мэдлэг</div>
+        <h3 class="font-bold text-lg mb-2 leading-snug">Боолттой бөмбөг торын давуу тал — яагаад 67% компани сонгодог вэ?</h3>
+        <p class="text-sm text-gray-600 mb-3">Хятадын ган бүтцийн холбоо 2023 оны тайландаа боолттой торын хувь 67% болжээ...</p>
+        <span class="text-xs text-gray-400">2026-08-30 · 3 минут</span>
+      </a>
+      <a href="article-detail.html" class="card-hover bg-gray-50 rounded-2xl p-6">
+        <div class="text-xs text-blue-600 font-medium mb-2">Зураг төсөл</div>
+        <h3 class="font-bold text-lg mb-2 leading-snug">Шатахуун түгээх станцын торын зураг төлөвлөгөөнд анхаарах зүйлс</h3>
+        <p class="text-sm text-gray-600 mb-3">Зурагт алдаа гарах нь барилгын аюулгүй байдалд нөлөөлдөг. Шалгах 7 үндсэн цэг...</p>
+        <span class="text-xs text-gray-400">2026-09-01 · 5 минут</span>
+      </a>
+      <a href="article-detail.html" class="card-hover bg-gray-50 rounded-2xl p-6">
+        <div class="text-xs text-blue-600 font-medium mb-2">Харьцуулалт</div>
+        <h3 class="font-bold text-lg mb-2 leading-snug">Хавтгай тор vs Трассе — аль нь дээр вэ?</h3>
+        <p class="text-sm text-gray-600 mb-3">Спорт заал, үзэсгэлэнгийн төв, үйлдвэрийн барилга — тус бүрд тохирох сонголт...</p>
+        <span class="text-xs text-gray-400">2026-08-27 · 4 минут</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-gradient-to-r from-blue-700 to-blue-900 text-white">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Таны төсөлд бид тусалж чадах уу?</h2>
+    <p class="text-xl text-blue-100 mb-8">Төслийнхөө талаар бидэнд хэлээрэй, бид 24 цагийн дотор үнийн санал хүргэнэ</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="contact.html" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 transition shadow-lg">Үнийн санал авах</a>
+      <a href="tel:+8618905377087" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-900 transition">📞 +86 189-0537-7087</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">ЖА</div>
+          <div class="text-white font-bold">Жуанььань</div>
+        </div>
+        <p class="text-sm leading-relaxed">Шандун Жуанььань Металл Бүтэцийн ХХК — ган тороон байгууламжийн мэргэжлийн үйлдвэрлэгч, дистрибьютор.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">Бүтээгдэхүүн</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="products.html" class="hover:text-white">Боолттой бөмбөг тор</a></li>
+          <li><a href="products.html" class="hover:text-white">Гагнасан бөмбөг тор</a></li>
+          <li><a href="products.html" class="hover:text-white">Конус хэлбэртэй тор</a></li>
+          <li><a href="products.html" class="hover:text-white">Захиалгат тор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">Холбоос</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-white">Нүүр</a></li>
+          <li><a href="about.html" class="hover:text-white">Бидний тухай</a></li>
+          <li><a href="cases.html" class="hover:text-white">Төслүүд</a></li>
+          <li><a href="honors.html" class="hover:text-white">Хүч чадал</a></li>
+          <li><a href="articles.html" class="hover:text-white">Мэдлэг</a></li>
+          <li><a href="contact.html" class="hover:text-white">Холбогдох</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-4">Холбогдох</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 +86 189-0537-7087</li>
+          <li>📍 Шандун муж, Жинин хот</li>
+          <li>🎯 Экспорт: Монгол, Орос, Төв Ази</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-12 pt-6 text-center text-sm">
+      © 2026 Шандун Жуанььань Металл Бүтэцийн ХХК. Бүх эрх хамгаалагдсан.
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+});
+</script>
+</body>
+</html>

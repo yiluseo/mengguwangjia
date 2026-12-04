@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Боолттой бөмбөг торын давуу тал — Яагаад 67% компани сонгодог вэ?</title>
+<meta name="description" content="Боолттой бөмбөг торын 5 гол давуу тал, яагаад олон компани үүнийг сонгодог.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mongolian:wght@300;400;500;700&display=swap');
+  body { font-family: 'Noto Sans Mongolian', sans-serif; }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s; }
+  .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+  article h2 { @apply text-2xl font-bold mt-10 mb-4 text-gray-900; }
+  article p { @apply text-gray-700 leading-relaxed mb-4; }
+  article ul { @apply text-gray-700 space-y-2 mb-4; }
+  article li::before { content: '▪ '; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="bg-gray-900 text-gray-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+    <span>📞 +86 189-0537-7087 </span>
+    <span class="hidden sm:block">Даваа-Бямба 08:00 - 20:00</span>
+  </div>
+</div>
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">ЖА</div>
+        <div><div class="font-bold text-gray-900 leading-tight">Жуанььань</div><div class="text-xs text-gray-500">Металл Бүтэц</div></div>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="nav-link font-medium">Нүүр</a>
+        <a href="about.html" class="nav-link font-medium">Бидний тухай</a>
+        <a href="products.html" class="nav-link font-medium">Бүтээгдэхүүн</a>
+        <a href="cases.html" class="nav-link font-medium">Төслүүд</a>
+        <a href="honors.html" class="nav-link font-medium">Хүч чадал</a>
+        <a href="articles.html" class="nav-link active font-medium">Мэдлэг</a>
+        <a href="contact.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition">Үнийн санал</a>
+      </div>
+      <button id="mobileBtn" class="md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu md:hidden pb-4 border-t">
+      <a href="index.html" class="block py-3 font-medium">Нүүр</a>
+      <a href="about.html" class="block py-3 font-medium">Бидний тухай</a>
+      <a href="products.html" class="block py-3 font-medium">Бүтээгдэхүүн</a>
+      <a href="cases.html" class="block py-3 font-medium">Төслүүд</a>
+      <a href="honors.html" class="block py-3 font-medium">Хүч чадал</a>
+      <a href="articles.html" class="block py-3 font-medium">Мэдлэг</a>
+      <a href="contact.html" class="block py-3 font-medium">Холбогдох</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<div class="bg-white border-b">
+  <div class="max-w-5xl mx-auto px-4 py-3 text-sm">
+    <a href="index.html" class="text-blue-600">Нүүр</a> &raquo;
+    <a href="articles.html" class="text-blue-600">Мэдлэг</a> &raquo;
+    <span class="text-gray-600 breadcrumb-title">Нийтлэл</span>
+  </div>
+</div>
+
+<!-- Article (JS renders from articles.json based on ?id=) -->
+<article class="py-12 bg-white">
+  <div class="max-w-5xl mx-auto px-4" id="detailContent">
+    <div class="text-center py-20 text-gray-400">loading...</div>
+  </div>
+</article>
+
+<!-- CTA -->
+<section class="py-16 bg-gradient-to-r from-blue-700 to-blue-900 text-white text-center">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-4">Төслийн талаар зөвлөгөө хэрэгтэй байна уу?</h2>
+    <p class="text-blue-100 mb-8">Зураг, мэдээлэл илгээж 24 цагийн дотор үнийн санал аваарай</p>
+    <a href="contact.html" class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 transition inline-block">Үнийн санал авах</a>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-gray-400">
+  <div class="max-w-7xl mx-auto px-4 py-12 text-center">
+    <p>© 2026 Шандун Жуанььань Металл Бүтэцийн ХХК. Бүх эрх хамгаалагдсан.</p>
+    <p class="text-sm mt-2">📞 +86 189-0537-7087 </p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('mobileBtn').addEventListener('click', function() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+document.querySelectorAll('#mobileMenu a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+});
+
+// ====== 根据 ?id= 加载详情 ======
+const articleId = new URLSearchParams(location.search).get('id');
+if (!articleId) {
+  document.getElementById('detailContent').innerHTML =
+    '<div class="text-center py-20"><p class="text-gray-400 mb-4">文章ID未指定</p><a href="articles.html" class="text-blue-600 hover:underline">← 返回文章列表</a></div>';
+} else {
+  fetch('articles.json')
+    .then(r => r.json())
+    .then(data => {
+      const a = data.articles.find(x => x.id === articleId);
+      if (!a) {
+        document.getElementById('detailContent').innerHTML =
+          '<div class="text-center py-20"><p class="text-gray-400 mb-4">文章不存在</p><a href="articles.html" class="text-blue-600 hover:underline">← 返回文章列表</a></div>';
+        return;
+      }
+
+      const cat = data.categories.find(c => c.id === a.category);
+      const catName = cat ? cat.name : a.category;
+      const colors = {
+        tech: 'bg-blue-100 text-blue-700',
+        design: 'bg-yellow-100 text-yellow-700',
+        compare: 'bg-purple-100 text-purple-700',
+        custom: 'bg-green-100 text-green-700',
+        maintain: 'bg-red-100 text-red-700',
+        news: 'bg-teal-100 text-teal-700'
+      };
+      const catClass = colors[a.category] || 'bg-gray-100 text-gray-700';
+
+      // 渲染
+      document.title = a.title + ' | Шандун Жуанььань';
+      document.querySelector('meta[name="description"]').content = a.excerpt || a.title;
+      document.querySelector('.breadcrumb-title').textContent = a.title.length > 30 ? a.title.slice(0,30)+'...' : a.title;
+
+      // 正文 HTML 处理：把 h3 加大一点，p 加样式
+      let bodyHtml = a.content || '';
+
+      // 相关文章（同分类或最新4篇排除自己）
+      const related = data.articles
+        .filter(x => x.id !== a.id)
+        .sort((a,b) => b.date.localeCompare(a.date))
+        .slice(0, 3);
+
+      document.getElementById('detailContent').innerHTML = `
+        <div class="text-center mb-10">
+          <span class="inline-block ${catClass} text-xs px-3 py-1 rounded-full font-medium mb-3">${catName}</span>
+          <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight">${a.title}</h1>
+          <div class="flex items-center justify-center gap-4 text-sm text-gray-500">
+            <span>${a.date}</span>
+            <span>·</span>
+            <span>${a.readTime || ''}</span>
+            <span>·</span>
+            <span>Шандун Жуанььань</span>
+          </div>
+        </div>
+
+        ${a.cover ? `<div class="h-72 overflow-hidden rounded-2xl mb-10"><img src="${a.cover}" class="w-full h-full object-cover"></div>` : ''}
+
+        <div class="max-w-3xl mx-auto article-body">
+          ${a.excerpt ? `<p class="text-lg text-gray-600 mb-8 font-medium border-l-4 border-blue-500 pl-4">${a.excerpt}</p>` : ''}
+          ${bodyHtml}
+        </div>
+
+        <!-- 返回 -->
+        <div class="max-w-3xl mx-auto mt-12 pt-8 border-t text-center">
+          <a href="articles.html" class="text-blue-600 font-medium hover:underline">← Бүх нийтлэлүүд</a>
+        </div>
+
+        <!-- 相关文章 -->
+        ${related.length > 0 ? `
+        <div class="mt-16">
+          <h3 class="text-xl font-bold mb-6">Холбоотой нийтлэлүүд</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            ${related.map(r => `
+              <a href="article-detail.html?id=${r.id}" class="block bg-gray-50 rounded-xl p-6 hover:shadow-lg transition">
+                <h4 class="font-bold mb-2 text-sm leading-snug">${r.title}</h4>
+                <p class="text-xs text-gray-500">${r.readTime || ''} · ${r.date}</p>
+              </a>
+            `).join('')}
+          </div>
+        </div>` : ''}
+      `;
+
+      // 给正文里的 h3 加样式
+      document.querySelectorAll('#detailContent .article-body h3').forEach(el => {
+        el.className = 'text-2xl font-bold mt-8 mb-4 text-gray-900';
+      });
+      document.querySelectorAll('#detailContent .article-body p').forEach(el => {
+        if (!el.className.includes('text-lg')) el.className = 'text-gray-700 leading-relaxed mb-4';
+      });
+    })
+    .catch(err => {
+      document.getElementById('detailContent').innerHTML = '<div class="text-center py-20 text-red-400">加载失败</div>';
+    });
+}
+</body>
+</html>
